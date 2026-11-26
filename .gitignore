@@ -1,0 +1,31 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.heritage-venv/
+heritage-venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated media
+outputs/images/*
+outputs/clips/*
+outputs/audio/*
+outputs/final/*
+
+# Preserve output directories
+!outputs/images/.gitkeep
+!outputs/clips/.gitkeep
+!outputs/audio/.gitkeep
+!outputs/final/.gitkeep
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
