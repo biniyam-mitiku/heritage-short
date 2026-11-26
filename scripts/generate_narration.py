@@ -4,6 +4,7 @@ import os
 import time
 import wave
 from pathlib import Path
+from dotenv import load_dotenv
 
 from google import genai
 from google.genai import types
@@ -23,15 +24,7 @@ MODEL = "gemini-3.8-flash-tts"
 VOICE = "Kore"
 SAMPLE_RATE = 24000
 
-API_KEY = os.getenv("GEMINI_API_KEY")
-
-if not API_KEY:
-    raise RuntimeError("GEMINI_API_KEY environment variable is missing.")
-
-client = genai.Client(
-    api_key=API_KEY,
-    http_options=types.HttpOptions(api_version="v1beta")
-)
+ENV_FILE = ROOT_DIR / ".env"
 
 
 # --------------------------------------------------
@@ -74,7 +67,7 @@ def log_run(record):
 # 5. Generate one narration clip
 # --------------------------------------------------
 
-def generate_clip(shot):
+def generate_clip(shot, client):
     shot_id = shot["id"]
     narration = shot["narration"]
 
@@ -153,14 +146,23 @@ def generate_clip(shot):
 # --------------------------------------------------
 
 def main():
+    load_dotenv(dotenv_path=ENV_FILE)
+    api_key = os.getenv("GEMINI_API_KEY")
+    if not api_key:
+        raise RuntimeError(f"GEMINI_API_KEY is missing. Check {ENV_FILE}.")
+    client = genai.Client(
+        api_key=api_key,
+        http_options=types.HttpOptions(api_version="v1beta")
+    )
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     storyboard = load_storyboard()
 
     for shot in storyboard["shots"]:
-        generate_clip(shot)
+        generate_clip(shot, client)
 
     print("\nNarration generation completed.")
+    client.close()
 
 
 if __name__ == "__main__":
