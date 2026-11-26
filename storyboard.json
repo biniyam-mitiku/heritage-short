@@ -1,0 +1,117 @@
+
+{
+  "title": "John: A Love That Remained",
+  "language": "English",
+  "target_duration_seconds": 73,
+  "audience": "Ethiopian Christian viewers and a general audience interested in biblical stories",
+  "visual_style": "Respectful Orthodox and Byzantine-inspired illustration, hand-painted appearance, warm muted earth tones, subtle gold accents, expressive but restrained emotion, atmospheric lighting, historically inspired biblical setting, consistent character designs, cinematic composition.",
+  "reference_assets": [],
+  "music": {
+    "description": "An original, gentle instrumental film score that begins with a solemn atmosphere, gradually develops emotional warmth, and resolves peacefully. The music must remain subtle beneath the narration.",
+    "mood": "Reverent, sorrowful, reflective, hopeful",
+    "instrumentation": [
+      "Soft strings",
+      "Gentle piano",
+      "Subtle traditional-inspired instrumental textures",
+      "Warm ambient pads"
+    ]
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "beat": "Opening - The moment",
+      "duration_seconds": 8,
+      "narration": "At Golgotha, beneath a darkening sky, Jesus faced the final hours of His earthly life.",
+      "visual_description": "A wide establishing view of Golgotha. Three crosses stand on a distant hill beneath a subdued, dramatic sky. The central cross is the visual focus. The atmosphere is solemn and reverent.",
+      "image_prompt": "Wide cinematic composition of Golgotha during the crucifixion, three wooden crosses on a rocky hill, the central cross prominent, distant ancient Jerusalem, dramatic muted sky, Orthodox Byzantine-inspired hand-painted illustration, warm earth tones, subtle gold accents, reverent religious atmosphere, detailed painterly textures, no text.",
+      "motion_prompt": "Slow, gentle camera push toward the central cross. Clouds move subtly across the sky.",
+      "shot_type": "extreme_wide",
+      "camera_movement": "slow_push_in",
+      "music_cue": "Begin with a quiet, solemn instrumental texture. Keep the opening restrained."
+    },
+    {
+      "id": "shot_02",
+      "beat": "The people at the cross",
+      "duration_seconds": 8,
+      "narration": "Nearby stood His mother, Mary, and others who had remained close through His suffering.",
+      "visual_description": "Mary stands near the cross with a small group of women. Their expressions communicate grief and devotion. The composition emphasizes their presence rather than dramatic gestures.",
+      "image_prompt": "Mary, mother of Jesus, standing near the foot of the cross with a small group of women, ancient Jerusalem setting, modest first-century clothing, restrained expressions of sorrow and devotion, Orthodox Byzantine-inspired hand-painted illustration, warm muted earth tones, subtle gold accents, respectful religious composition, no text.",
+      "motion_prompt": "Very slow camera movement toward Mary. Clothing moves gently in the breeze while the figures remain composed.",
+      "shot_type": "medium",
+      "camera_movement": "slow_push_in",
+      "music_cue": "Introduce a soft sustained string layer, maintaining the solemn mood."
+    },
+    {
+      "id": "shot_03",
+      "beat": "John's presence",
+      "duration_seconds": 9,
+      "narration": "Among them was the disciple Jesus loved, traditionally identified as John, who had followed Him and stayed near.",
+      "visual_description": "John stands close to Mary and the cross. He is portrayed as a young adult man with consistent facial features, dark hair, a simple earth-toned robe, and a contemplative expression.",
+      "image_prompt": "John the Apostle, traditionally identified as the beloved disciple, standing near Mary beneath the cross, young adult man with dark hair, simple earth-toned biblical robe, compassionate and contemplative expression, ancient Jerusalem, Orthodox Byzantine-inspired hand-painted illustration, subtle gold accents, consistent character design, no text.",
+      "motion_prompt": "Slow camera push toward John. His robe moves slightly in the breeze; keep facial features stable.",
+      "shot_type": "medium",
+      "camera_movement": "slow_push_in",
+      "music_cue": "Introduce a gentle melodic phrase that gives the scene a personal emotional focus."
+    },
+    {
+      "id": "shot_04",
+      "beat": "A final act of care",
+      "duration_seconds": 8,
+      "narration": "From the cross, Jesus looked upon His mother and the disciple standing beside her.",
+      "visual_description": "A respectful composition showing Jesus on the cross looking toward Mary and John below. The framing connects the three characters visually.",
+      "image_prompt": "Respectful biblical scene showing Jesus on the cross looking toward Mary and John standing below, composition connecting their gazes, restrained emotion, ancient Jerusalem, Orthodox Byzantine-inspired religious illustration, hand-painted textures, subdued dramatic lighting, muted earth tones and subtle gold accents, no text.",
+      "motion_prompt": "Slow, subtle camera movement toward the three figures. Avoid exaggerated body or facial movement.",
+      "shot_type": "medium",
+      "camera_movement": "slow_push_in",
+      "music_cue": "Allow the existing melody to become slightly more expressive, without overpowering the narration."
+    },
+    {
+      "id": "shot_05",
+      "beat": "The entrusted responsibility",
+      "duration_seconds": 9,
+      "narration": "He entrusted Mary to the disciple, asking him to receive her as his own mother.",
+      "visual_description": "A close composition of Mary and John near the cross, emphasizing the solemn moment of entrustment. Their attention is directed toward Jesus.",
+      "image_prompt": "Close emotional composition of Mary and John standing together beneath the cross, both looking toward Jesus, a moment of solemn responsibility and compassion, Orthodox Byzantine-inspired hand-painted illustration, restrained expressions, warm muted colors, subtle golden highlights, respectful biblical atmosphere, no text.",
+      "motion_prompt": "A gentle camera push toward Mary and John. Keep movement minimal and preserve the composition.",
+      "shot_type": "close_up",
+      "camera_movement": "slow_push_in",
+      "music_cue": "Reach the emotional center with a gentle rise in the strings, leaving space for the narration."
+    },
+    {
+      "id": "shot_06",
+      "beat": "Love becomes responsibility",
+      "duration_seconds": 10,
+      "narration": "John's place beside Jesus now carried a responsibility beyond that moment: to care for Mary in the days ahead.",
+      "visual_description": "John stands beside Mary, his posture suggesting attentiveness and responsibility. The cross remains visible in the background, connecting this new responsibility to Jesus.",
+      "image_prompt": "John standing attentively beside Mary beneath the cross, his posture communicating compassion, commitment and responsibility, cross visible in the distant background, ancient Jerusalem, Orthodox Byzantine-inspired hand-painted illustration, consistent John and Mary character designs, subtle gold accents, warm earth tones, no text.",
+      "motion_prompt": "Slow camera pull outward to reveal both characters and the cross in the background. Keep the figures stable.",
+      "shot_type": "medium",
+      "camera_movement": "slow_pull_out",
+      "music_cue": "Transition gradually from sorrow toward warmth and quiet hope."
+    },
+    {
+      "id": "shot_07",
+      "beat": "The responsibility accepted",
+      "duration_seconds": 11,
+      "narration": "The Gospel tells us that from that hour, the disciple took her into his own home, accepting the responsibility entrusted to him.",
+      "visual_description": "John and Mary are shown together walking toward a modest ancient Jerusalem home. The scene represents the Gospel's account of John taking Mary into his care.",
+      "image_prompt": "John accompanying Mary toward a modest first-century Jerusalem home, ancient stone architecture, simple doorway, warm afternoon light, quiet atmosphere of care and acceptance, Orthodox Byzantine-inspired hand-painted illustration, consistent character designs, muted earth tones and subtle gold accents, no text.",
+      "motion_prompt": "Gentle lateral camera movement as John and Mary walk slowly toward the home. Keep movement natural and minimal.",
+      "shot_type": "wide",
+      "camera_movement": "pan_right",
+      "music_cue": "Develop the warm melodic theme gently, suggesting the continuation of love through action."
+    },
+    {
+      "id": "shot_08",
+      "beat": "Closing - A lasting message",
+      "duration_seconds": 10,
+      "narration": "In a moment of sorrow, love became an act of faithfulness. What was entrusted continued through care, beyond the cross.",
+      "visual_description": "A peaceful closing composition of John and Mary near the entrance of their home, with warm light illuminating the scene. The atmosphere conveys continuity, faithfulness, and hope.",
+      "image_prompt": "Peaceful closing scene of John and Mary near the entrance of a modest ancient Jerusalem home, warm golden light illuminating the figures, atmosphere of faithfulness, care and hope, Orthodox Byzantine-inspired hand-painted illustration, elegant restrained composition, subtle gold accents, muted warm earth tones, no text.",
+      "motion_prompt": "Very slow camera pull outward as the warm light fills the composition. End with a gentle visual hold.",
+      "shot_type": "wide",
+      "camera_movement": "slow_pull_out",
+      "music_cue": "Resolve the melodic theme gently and allow the score to fade toward silence."
+    }
+  ]
+}
