@@ -14,16 +14,36 @@ heritage-venv/
 .ipynb_checkpoints/
 
 # Generated media
+# Generated media
+outputs/**/*.mp4
+outputs/**/*.wav
+outputs/**/*.mp3
+outputs/**/*.jpg
+outputs/**/*.png
+
+# Temporary files
+*.tmp
+*.log
+outputs/.cache/
 outputs/images/*
 outputs/clips/*
 outputs/audio/*
-outputs/final/*
+outputs/script/*
+outputs/keyframes/*
+outputs/shots/*
+outputs/narration/*
+outputs/music/*
 
 # Preserve output directories
 !outputs/images/.gitkeep
 !outputs/clips/.gitkeep
 !outputs/audio/.gitkeep
 !outputs/final/.gitkeep
+!outputs/script/.gitkeep
+!outputs/keyframes/.gitkeep
+!outputs/shots/.gitkeep
+!outputs/narration/.gitkeep
+!outputs/music/.gitkeep
 
 # OS and editor files
 .DS_Store
